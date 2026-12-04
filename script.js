@@ -1,12 +1,12 @@
 // DUelo ARCANO — Super Trunfo + alternância de quem escolhe o atributo.
 // Configuração atual: Dragão = Super Trunfo; Guerreiro = carta nº 1.
 const cartas = [
- {nome:"Guerreiro",forca:7,mana:3,arcano:4,tipo:"GUERREIRO",simbolo:"⚔",imagem:"imagens/guerreiro.jpg",numero:1},
- {nome:"Monge",forca:4,mana:7,arcano:5,tipo:"MAGO ESPIRITUAL",simbolo:"✦",imagem:"imagens/monge.jpg",numero:2},
- {nome:"Tanque",forca:6,mana:4,arcano:3,tipo:"GUARDIÃO",simbolo:"🛡",imagem:"imagens/tanque.jpg",numero:3},
- {nome:"Guarda",forca:5,mana:3,arcano:4,tipo:"PROTETOR",simbolo:"🎖",imagem:"imagens/guarda.jpg",numero:4},
- {nome:"Ladrão",forca:3,mana:5,arcano:6,tipo:"LÂMINA SOMBRIA",simbolo:"🗡",imagem:"imagens/ladrao.jpg",numero:5},
- {nome:"Dragão",forca:10,mana:6,arcano:8,tipo:"DRAGÃO MÍSTICO",simbolo:"🐉",imagem:"imagens/dragao.jpg",numero:6,superTrunfo:true}
+ {nome:"Guerreiro",forca:7,mana:3,arcano:4,tipo:"GUERREIRO",simbolo:"⚔",imagem:"Imagens/guerreiro.jpg",numero:1},
+ {nome:"Monge",forca:4,mana:7,arcano:5,tipo:"MAGO ESPIRITUAL",simbolo:"✦",imagem:"Imagens/monge.jpg",numero:2},
+ {nome:"Tanque",forca:6,mana:4,arcano:3,tipo:"GUARDIÃO",simbolo:"🛡",imagem:"Imagens/tanque.jpg",numero:3},
+ {nome:"Guarda",forca:5,mana:3,arcano:4,tipo:"PROTETOR",simbolo:"🎖",imagem:"Imagens/guarda.jpg",numero:4},
+ {nome:"Ladrão",forca:3,mana:5,arcano:6,tipo:"LÂMINA SOMBRIA",simbolo:"🗡",imagem:"Imagens/ladrao.jpg",numero:5},
+ {nome:"Dragão",forca:10,mana:6,arcano:8,tipo:"DRAGÃO MÍSTICO",simbolo:"🐉",imagem:"Imagens/dragao.jpg",numero:6,superTrunfo:true}
 ];
 let pontosJogador=0,pontosBot=0,empates=0;
 let vezEscolha="jogador",cartaJogador=null,cartaBot=null,aguardandoAtributo=false;
